@@ -1,5 +1,5 @@
 Hayat Luxury GIS - Updated Map Data Export
-Generated: 11/25/2026, 2:00:34 PM
+Generated: 12/19/2026, 6:21:50 PM
 
 Upload only these four files to GitHub for normal daily map updates:
 - js/admin_inventory_data.js
@@ -9,5 +9,4 @@ Upload only these four files to GitHub for normal daily map updates:
 
 Do not place data files in the repository root. Keep each file in its matching folder path.
 
-Included inventory records: 517
-
+Included inventory records: 527
